@@ -1,0 +1,17 @@
+[
+  {"question": "Where on the feasible polyhedron can I always find an optimal LP solution?", "expected": "at a vertex", "page": 1},
+  {"question": "How do you convert an inequality constraint into an equality?", "expected": "slack variables", "page": 1},
+  {"question": "Who invented the simplex algorithm and when?", "expected": "Dantzig in 1947", "page": 2},
+  {"question": "How is the variable that leaves the basis selected?", "expected": "minimum ratio test", "page": 2},
+  {"question": "Which rule stops the simplex method from looping forever?", "expected": "Bland's rule", "page": 2},
+  {"question": "How do I get an initial basic feasible solution when none is obvious?", "expected": "Phase I", "page": 2},
+  {"question": "What does strong duality state about the optimal values?", "expected": "both optimal objective values are equal", "page": 3},
+  {"question": "What is the economic meaning of an optimal dual variable?", "expected": "shadow price", "page": 3},
+  {"question": "What kind of variable models a yes or no decision like opening a warehouse?", "expected": "Binary variables", "page": 4},
+  {"question": "What is the best integer solution found so far called in branch and bound?", "expected": "incumbent", "page": 4},
+  {"question": "Name a classic family of cutting planes.", "expected": "Gomory cuts", "page": 4},
+  {"question": "Why are convex problems easier to solve?", "expected": "every local minimum is a global minimum", "page": 5},
+  {"question": "What happens if the learning rate is too big?", "expected": "diverge", "page": 5},
+  {"question": "Which method uses second derivatives and converges quadratically?", "expected": "Newton's method", "page": 5},
+  {"question": "What are the four optimality conditions for problems with inequality constraints?", "expected": "stationarity, primal feasibility", "page": 6}
+]
