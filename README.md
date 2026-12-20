@@ -1,5 +1,7 @@
 # RAG Study Assistant
 
+[![CI](https://github.com/veerankyvijay/rag-study-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/veerankyvijay/rag-study-assistant/actions/workflows/ci.yml)
+
 Ask questions about your own course PDFs and get an answer **with the page it came from**.
 
 Built as a learning project for my Master in Data Science: I wanted one place to search
